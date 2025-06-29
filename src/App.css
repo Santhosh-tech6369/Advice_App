@@ -1,0 +1,27 @@
+*{
+  
+  font-family: sans-serif;
+}
+body{
+  width: 100vw;
+  height: 100vh;
+  background-color: #B026DE;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button{
+  border: none;
+  background: #530382;
+  color: antiquewhite;
+  padding: 10px 50px;
+  display: flex;
+  text-align: center;
+  width: 200px;
+  font-size: medium;
+  border-radius: 6px;
+}
+h5{
+  color: #d2dae2;
+
+}
