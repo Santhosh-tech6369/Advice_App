@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Advice_App/static/css/main.d6df43fd.css",
+    "main.js": "/Advice_App/static/js/main.43cf61f6.js",
+    "static/js/453.08d51431.chunk.js": "/Advice_App/static/js/453.08d51431.chunk.js",
+    "index.html": "/Advice_App/index.html",
+    "main.d6df43fd.css.map": "/Advice_App/static/css/main.d6df43fd.css.map",
+    "main.43cf61f6.js.map": "/Advice_App/static/js/main.43cf61f6.js.map",
+    "453.08d51431.chunk.js.map": "/Advice_App/static/js/453.08d51431.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6df43fd.css",
+    "static/js/main.43cf61f6.js"
+  ]
+}
